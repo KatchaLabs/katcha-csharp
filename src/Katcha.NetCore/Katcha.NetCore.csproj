@@ -9,7 +9,7 @@
     <Company>Katcha Team</Company>
     <PackageProjectUrl>https://docs.katcha.eu/</PackageProjectUrl>
     <RepositoryUrl>https://docs.katcha.eu/plugins</RepositoryUrl>
-    <Copyright>Copyright (c) Arcaptcha 2021</Copyright>
+    <Copyright>Katcha. See THIRD-PARTY-NOTICES.txt.</Copyright>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <Description>One of the most well-documented Katcha libraries in the open source community</Description>
     <PackageReleaseNotes>This is the first verison of this library</PackageReleaseNotes>
@@ -27,6 +27,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Katcha.Core\Katcha.Core.csproj" />
+    <None Include="..\..\THIRD-PARTY-NOTICES.txt" Pack="true" PackagePath="/" />
   </ItemGroup>
 
   <Target DependsOnTargets="ResolveReferences" Name="CopyProjectReferencesToPackage">

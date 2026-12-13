@@ -10,7 +10,7 @@ using System.Runtime.InteropServices;
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("Katcha")]
 [assembly: AssemblyProduct("Katcha")]
-[assembly: AssemblyCopyright("Copyright © Arcaptcha 2021")]
+[assembly: AssemblyCopyright("Katcha. See THIRD-PARTY-NOTICES.txt.")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 

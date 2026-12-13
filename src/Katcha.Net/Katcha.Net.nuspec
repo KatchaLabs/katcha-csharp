@@ -13,4 +13,7 @@
     <releaseNotes>First verion ready to use.</releaseNotes>
     <copyright>$copyright$</copyright>
   </metadata>
+  <files>
+    <file src="..\..\THIRD-PARTY-NOTICES.txt" target="" />
+  </files>
 </package>

@@ -1,0 +1,6 @@
+The original C# library includes the following copyright notice:
+
+Copyright (c) Arcaptcha 2021
+
+The upstream NuGet package declares the MIT license.
+https://licenses.nuget.org/MIT
