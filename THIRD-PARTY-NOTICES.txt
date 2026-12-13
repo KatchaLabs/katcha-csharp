@@ -1,8 +1,8 @@
 Katcha C# third-party notices
 
-The original library includes the following copyright notice:
+Copyright notice for the Katcha C# library:
 
-Copyright (c) Arcaptcha 2021
+Copyright (c) Katcha 2021
 
 The upstream NuGet package declares the MIT license.
 https://licenses.nuget.org/MIT
