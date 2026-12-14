@@ -4,7 +4,7 @@
     <TargetFramework>netcoreapp3.1</TargetFramework>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
     <TargetsForTfmSpecificBuildOutput>$(TargetsForTfmSpecificBuildOutput);CopyProjectReferencesToPackage</TargetsForTfmSpecificBuildOutput>
-    <Authors>Masoud Ghasemi</Authors>
+    <Authors>Katcha</Authors>
     <Product>https://docs.katcha.eu/</Product>
     <Company>Katcha Team</Company>
     <PackageProjectUrl>https://docs.katcha.eu/</PackageProjectUrl>
